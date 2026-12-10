@@ -10,7 +10,7 @@ public:
 
         for (auto op : operations) {
             int pos = mp[op[0]];
-            mp[op[0]] = -1;
+            mp.erase(op[0]);
             nums[pos] = op[1];
             mp[op[1]] = pos;
         }
