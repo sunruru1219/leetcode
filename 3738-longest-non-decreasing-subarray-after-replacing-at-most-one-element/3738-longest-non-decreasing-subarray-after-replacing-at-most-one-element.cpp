@@ -24,16 +24,12 @@ public:
         if (M + 1 <= n) M++;        
 
         // try to combine two subarray
-        int combineM = 1;
         for (int i = 1; i < n - 1; ++i) {
             if (nums[i - 1] <= nums[i + 1]) {
-                combineM = max(combineM, pref[i - 1] + suff[i + 1] + 1);
+                M = max(M, pref[i - 1] + suff[i + 1] + 1);
             }
         }
         
-        // we can change a number before/after max subarray
-        if (M + 1 <= n) M++;
-
-        return max(M, combineM);
+        return M;
     }
 };
