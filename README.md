@@ -303,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sunruru1219/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/sunruru1219/leetcode/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/sunruru1219/leetcode/tree/master/0224-basic-calculator) |
+| [0319-bulb-switcher](https://github.com/sunruru1219/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sunruru1219/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sunruru1219/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/sunruru1219/leetcode/tree/master/1201-ugly-number-iii) |
@@ -476,4 +477,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/sunruru1219/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sunruru1219/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
